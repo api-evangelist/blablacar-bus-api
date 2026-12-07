@@ -88,27 +88,33 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Blablacar Bus Api Agentic Access](https://apis.io/agentic-access/blablacar-bus-api/blablacar-bus-api-agentic-access/)
+- [BlaBlaCar Bus API Agentic Access](https://apis.io/agentic-access/blablacar-bus-api/blablacar-bus-api-agentic-access/)
 
-#### JSON Schema (5)
+#### JSON Schema (11)
 
 The data models the API reads and writes.
 
 - [Booking](https://apis.io/schemas/blablacar-bus-api/blablacar-bus-api-booking/)
+- [BookingRequest](https://apis.io/schemas/blablacar-bus-api/blablacar-bus-api-booking-request/)
+- [BookingResponse](https://apis.io/schemas/blablacar-bus-api/blablacar-bus-api-booking-response/)
+- [CancellationResponse](https://apis.io/schemas/blablacar-bus-api/blablacar-bus-api-cancellation-response/)
 - [Route](https://apis.io/schemas/blablacar-bus-api/blablacar-bus-api-route/)
+- [RouteListResponse](https://apis.io/schemas/blablacar-bus-api/blablacar-bus-api-route-list-response/)
 - [Station](https://apis.io/schemas/blablacar-bus-api/blablacar-bus-api-station/)
+- [StationListResponse](https://apis.io/schemas/blablacar-bus-api/blablacar-bus-api-station-list-response/)
 - [Ticket](https://apis.io/schemas/blablacar-bus-api/blablacar-bus-api-ticket/)
 - [Trip](https://apis.io/schemas/blablacar-bus-api/blablacar-bus-api-trip/)
+- [TripListResponse](https://apis.io/schemas/blablacar-bus-api/blablacar-bus-api-trip-list-response/)
 
 #### JSON Structure (5)
 
 Data models expressed in JSON Structure.
 
-- [Blablacar Bus Api Booking Structure](https://apis.io/json-structure/blablacar-bus-api/blablacar-bus-api-booking-structure/)
-- [Blablacar Bus Api Route Structure](https://apis.io/json-structure/blablacar-bus-api/blablacar-bus-api-route-structure/)
-- [Blablacar Bus Api Station Structure](https://apis.io/json-structure/blablacar-bus-api/blablacar-bus-api-station-structure/)
-- [Blablacar Bus Api Ticket Structure](https://apis.io/json-structure/blablacar-bus-api/blablacar-bus-api-ticket-structure/)
-- [Blablacar Bus Api Trip Structure](https://apis.io/json-structure/blablacar-bus-api/blablacar-bus-api-trip-structure/)
+- [BlaBlaCar Bus API Booking Structure](https://apis.io/json-structure/blablacar-bus-api/blablacar-bus-api-booking-structure/)
+- [BlaBlaCar Bus API Route Structure](https://apis.io/json-structure/blablacar-bus-api/blablacar-bus-api-route-structure/)
+- [BlaBlaCar Bus API Station Structure](https://apis.io/json-structure/blablacar-bus-api/blablacar-bus-api-station-structure/)
+- [BlaBlaCar Bus API Ticket Structure](https://apis.io/json-structure/blablacar-bus-api/blablacar-bus-api-ticket-structure/)
+- [BlaBlaCar Bus API Trip Structure](https://apis.io/json-structure/blablacar-bus-api/blablacar-bus-api-trip-structure/)
 
 #### JSON-LD (1)
 
@@ -126,11 +132,11 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Blablacar Bus Api Booking Example](https://apis.io/examples/blablacar-bus-api/blablacar-bus-api-booking-example/)
-- [Blablacar Bus Api Route Example](https://apis.io/examples/blablacar-bus-api/blablacar-bus-api-route-example/)
-- [Blablacar Bus Api Station Example](https://apis.io/examples/blablacar-bus-api/blablacar-bus-api-station-example/)
-- [Blablacar Bus Api Ticket Example](https://apis.io/examples/blablacar-bus-api/blablacar-bus-api-ticket-example/)
-- [Blablacar Bus Api Trip Example](https://apis.io/examples/blablacar-bus-api/blablacar-bus-api-trip-example/)
+- [BlaBlaCar Bus API Booking Example](https://apis.io/examples/blablacar-bus-api/blablacar-bus-api-booking-example/)
+- [BlaBlaCar Bus API Route Example](https://apis.io/examples/blablacar-bus-api/blablacar-bus-api-route-example/)
+- [BlaBlaCar Bus API Station Example](https://apis.io/examples/blablacar-bus-api/blablacar-bus-api-station-example/)
+- [BlaBlaCar Bus API Ticket Example](https://apis.io/examples/blablacar-bus-api/blablacar-bus-api-ticket-example/)
+- [BlaBlaCar Bus API Trip Example](https://apis.io/examples/blablacar-bus-api/blablacar-bus-api-trip-example/)
 
 #### Collections (5)
 
@@ -142,38 +148,39 @@ Postman and Open Collection request collections.
 - [BlaBlaCar Bus Bookings Tickets API](https://apis.io/collections/blablacar-bus-api/open-blablacar-bus-api-tickets-api/)
 - [BlaBlaCar Bus Bookings Trips API](https://apis.io/collections/blablacar-bus-api/open-blablacar-bus-api-trips-api/)
 
-#### Governance rules (2)
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [BlaBlaCar Bus API — jsonschema rules](https://apis.io/rules/blablacar-bus-api/blablacar-bus-api-jsonschema-spectral-rules/)
+- [BlaBlaCar Bus API API Rules](https://apis.io/rules/blablacar-bus-api/blablacar-bus-api-rules/)
 - [BlaBlaCar Bus API API Rules](https://apis.io/rules/blablacar-bus-api/blablacar-bus-api-spectral-rules/)
 
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Blablacar Bus Api Authentication](https://apis.io/security/blablacar-bus-api/blablacar-bus-api-authentication/)
-- [Blablacar Bus Api Domain Security](https://apis.io/security/blablacar-bus-api/blablacar-bus-api-domain-security/)
-- [Blablacar Bus Api Vulnerability Disclosure](https://apis.io/security/blablacar-bus-api/blablacar-bus-api-vulnerability-disclosure/)
+- [BlaBlaCar Bus API Authentication](https://apis.io/security/blablacar-bus-api/blablacar-bus-api-authentication/)
+- [BlaBlaCar Bus API Domain Security](https://apis.io/security/blablacar-bus-api/blablacar-bus-api-domain-security/)
+- [BlaBlaCar Bus API Vulnerability Disclosure](https://apis.io/security/blablacar-bus-api/blablacar-bus-api-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Blablacar Bus Api Plans Pricing](https://apis.io/plans/blablacar-bus-api/blablacar-bus-api-plans-pricing/)
+- [BlaBlaCar Bus API Plans Pricing](https://apis.io/plans/blablacar-bus-api/blablacar-bus-api-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Blablacar Bus Api Rate Limits](https://apis.io/rate-limits/blablacar-bus-api/blablacar-bus-api-rate-limits/)
+- [BlaBlaCar Bus API Rate Limits](https://apis.io/rate-limits/blablacar-bus-api/blablacar-bus-api-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Blablacar Bus Api Finops](https://apis.io/finops/blablacar-bus-api/blablacar-bus-api-finops/)
+- [BlaBlaCar Bus API Finops](https://apis.io/finops/blablacar-bus-api/blablacar-bus-api-finops/)
 
 ## Where to find this API
 
@@ -187,18 +194,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 27.0** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 28.6** — thin · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
 | Discoverability | 62.5 |
 | Contract quality | 21.7 |
 | Contract governance | 27.3 |
-| Operational transparency | 10.5 |
-| Developer ergonomics | 16.7 |
+| Operational transparency | 21.1 |
+| Developer ergonomics | 17.9 |
 | Access clarity | 28.9 |
 
-**Agent readiness 24.7** — agent-aware
+**Agent readiness 26.3** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -221,6 +228,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
 
 **Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
 
